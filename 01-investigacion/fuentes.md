@@ -2,6 +2,10 @@
 
 **Enlace compartido del hilo de Perplexity:** [(https://use.ai/share/57d87184-f6c5-4b61-a9f7-f8f02570067c)]
 
+
+Me equivoque de aplicacion y volvi a hacer la busqueda en donde correspondia, Perplexity. 
+[(https://www.perplexity.ai/session/fb838d8d-e375-499f-a486-ca83b2c53c02)]
+
 ---
 
 ## Búsqueda 1
